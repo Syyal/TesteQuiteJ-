@@ -1,0 +1,17 @@
+#Bibliotecas utilizadas no projeto
+
+Flask, pandas, pandassql, zipfile
+
+# Testes feitos no Postman
+
+1. Teste de rota /tipo/<id> (GET)
+   - URL: http://localhost:5000/tipo/1
+   - Objetivo: Verificar se a API retorna corretamente o tipo com ID 1.
+
+2. Teste de rota /tipo/<id> com ID inexistente (GET)
+   - URL: http://localhost:5000/tipo/999
+   - Objetivo: Verificar se a API retorna um erro 404 quando o tipo não existe.
+
+3. Teste de consulta de múltiplos tipos
+   - URL: http://localhost:5000/tipo/2
+   - Objetivo: Validar que cada ID retorna o tipo correto.
